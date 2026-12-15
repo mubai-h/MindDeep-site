@@ -1,83 +1,83 @@
-<!DOCTYPE html>
+<！doctype html>
 <html lang="zh-CN">
-<head>
+<头>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MindDeep 高深思维 · 团队官网</title>
-<style>
-  :root {
+<元名称=“视口”内容=“宽度=设备宽度，初始比例=1.0”>
+<标题>MindDeep 高深思维 · 团队官网</标题>
+<风格>
+：root{
     --bg-1: #0b0f1a;
     --bg-2: #171126;
-    --glass: rgba(255, 255, 255, 0.09);
-    --glass-line: rgba(255, 255, 255, 0.16);
-    --text: #f2f3f8;
-    --text-dim: rgba(242, 243, 248, 0.62);
+--玻璃：rgba(255，255，255，0.09)；
+--玻璃线：rgba(255，255，255，0.16)；
+--text：#f2f3f8；
+--text-dim:rgba(242，243，248，0.62)；
     --accent: #8b9bff;
-    --accent-2: #c39bff;
+--重音-2：#c39bff；
   }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { height: 100%; overflow: hidden; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: radial-gradient(ellipse at 50% 0%, var(--bg-2), var(--bg-1) 65%);
-    color: var(--text);
-  }
-
-  .blobs { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-  .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.45; will-change: transform; }
-  .b1 { width: 46vw; height: 46vw; left: -10vw; top: -12vw; background: #5a6cff; animation: drift1 20s ease-in-out infinite alternate; }
-  .b2 { width: 38vw; height: 38vw; right: -8vw; top: 22vh; background: #a86bff; animation: drift2 24s ease-in-out infinite alternate; }
-  .b3 { width: 34vw; height: 34vw; left: 18vw; bottom: -14vw; background: #3aa0ff; animation: drift3 22s ease-in-out infinite alternate; }
-  @keyframes drift1 { to { transform: translate(8vw, 6vh) scale(1.15); } }
-  @keyframes drift2 { to { transform: translate(-6vw, -5vh) scale(1.1); } }
-  @keyframes drift3 { to { transform: translate(-7vw, -6vh) scale(1.18); } }
-
-  .glass {
-    background: linear-gradient(145deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05) 55%, rgba(255,255,255,0.03));
-    backdrop-filter: blur(20px) saturate(150%);
-    -webkit-backdrop-filter: blur(20px) saturate(150%);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 24px;
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -1px 0 rgba(255, 255, 255, 0.05);
-    transition: box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
-  }
-  .member-row:hover, .app-card:hover, .placeholder-app:hover {
-    border-color: rgba(255, 255, 255, 0.3);
-    box-shadow: 0 16px 44px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+*{边距：0；填充：0；框大小：border-box；}
+HTML，正文{高度：100%；溢出：隐藏；}
+正文{
+字体系列：-apple-system，BlinkMacSystemFont，“Segoe UI”，“Noto 没有 CJK SC”，“Pingfang SC”，“Microsoft Yahei”，无衬线；
+    
+颜色：var
   }
 
-  nav {
-    position: fixed; top: 16px; left: 50%; transform: translateX(-50%);
-    z-index: 20; width: min(1120px, calc(100% - 32px));
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 12px 20px; border-radius: 18px;
-  }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; letter-spacing: 0.02em; }
-  .brand img { width: 30px; height: 30px; border-radius: 8px; }
-  .brand-sub { font-size: 12px; font-weight: 500; color: var(--text-dim); letter-spacing: 0.04em; }
-  .nav-links { display: flex; gap: 8px; }
-  .nav-link {
-    color: var(--text-dim); background: none; border: none; cursor: pointer;
-    font-size: 15px; padding: 8px 14px; border-radius: 12px; transition: color 0.25s, background 0.25s;
-  }
-  .nav-link:hover { color: var(--text); }
-  .nav-link.active { color: var(--text); background: rgba(139, 155, 255, 0.18); }
+.
+.
+.
+.
+.
+@keyframes
+改变
+@keyframes
 
-  .page {
-    position: fixed; inset: 0; z-index: 1;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    padding: 92px 24px 44px; overflow-y: auto;
-    opacity: 0; visibility: hidden; transform: translateY(12px);
-    transition: opacity 0.45s ease, visibility 0.45s, transform 0.45s ease;
-  }
-  .page.active { opacity: 1; visibility: visible; transform: none; }
-  .page .inner { width: min(1000px, 100%); }
+.
+度
+背景滤波器：模糊(20px)饱和(150%)；
+    
+边框：1px实体rgba(255，255，255，0.18)；
+边界半径：24px；
+盒阴影：012px40pxrgba(0，0，0，0.38)，插图01px0rgba(255，255，255，0.22)，插图0-1px0rgba(255，255，255，0.05)；
+过渡：框影0
+  
+.
+边框颜色：rgba(255，255，255，0.3)；
+盒阴影：016px44pxrgba
+  
 
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .page.active .reveal { opacity: 1; transform: none; }
-  .page.active .reveal:nth-child(2) { transition-delay: 0.08s; }
-  .page.active .reveal:nth-child(3) { transition-delay: 0.16s; }
-  .page.active .reveal:nth-child(4) { transition-delay: 0.24s; }
+NAV{
+位置：固定；顶部：16px；左侧：50
+Z指数：20；宽度：min(1120px，calc(100%-32px))；
+显示：弹性；对齐项目：居中；对齐内容：间距；
+填充：12px20px；边界半径：18px；
+  
+.
+.
+.
+.
+.
+颜色：var
+字体大小：15px；填充：8px14px；边框半径：12px；过渡：颜色0
+  
+  .
+  .
+
+.
+位置：固定；插入：0；z索引：1；
+显示：弹性；弹性方向：柱；对齐项目：居中；对齐内容：居中；
+padding
+不透明度：0；可见性：隐藏；变换：translateY(12px)；
+过渡：不透明度0
+  
+.
+.
+
+.
+.
+.
+.
+.
 
   /* 团队首页 */
   #team-home .inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
